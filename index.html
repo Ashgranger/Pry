@@ -2,160 +2,136 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fevro Browser Privacy Policy</title>
-<meta name="description" content="Privacy Policy for Fevro Browser, a fast, private Android web browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy – Fevro Browser</title>
+<meta name="description" content="Privacy Policy for Fevro Browser for Android: what stays on your device, what is sent off it, and how to control it.">
 <style>
-  :root {
-    --bg: #fbfbfd;
-    --text: #1c2233;
-    --muted: #5a6479;
-    --accent: #3b5bdb;
-    --rule: #dfe3ec;
-    --panel: #eef1fb;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0f1320;
-      --text: #e6e9f2;
-      --muted: #9aa3b8;
-      --accent: #8fa8ff;
-      --rule: #262c40;
-      --panel: #171c30;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 17px/1.7 Georgia, "Iowan Old Style", "Palatino Linotype", serif;
-  }
-  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  h1, h2, .meta, nav { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 .75rem; }
-  h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
-  p, ul { margin: .75rem 0; }
-  ul { padding-left: 1.25rem; }
-  li { margin: .4rem 0; }
-  a { color: var(--accent); }
-  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
-  .meta { background: var(--panel); border-radius: 10px; padding: 1rem 1.25rem; font-size: .95rem; color: var(--muted); }
-  .meta strong { color: var(--text); }
-  .meta div { margin: .2rem 0; }
-  nav { font-size: .95rem; margin: 1.5rem 0 0; }
-  nav ol { columns: 2; column-gap: 2rem; padding-left: 1.25rem; margin: .5rem 0 0; }
-  nav li { margin: .2rem 0; }
-  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
-  @media (max-width: 560px) {
-    h1 { font-size: 1.7rem; }
-    nav ol { columns: 1; }
-  }
+:root{
+  --bg:#fbfaf8; --text:#1d2330; --muted:#566074; --rule:#d9dde5; --link:#0b57d0; --note-bg:#eef3fb; --note-bar:#0b57d0;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#14171d; --text:#e6e9ef; --muted:#9aa4b6; --rule:#2b313c; --link:#8ab4f8; --note-bg:#1b2232; --note-bar:#8ab4f8; color-scheme:dark}
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+main{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .4rem}
+h2{font-size:1.3rem;line-height:1.3;margin:2.4rem 0 .6rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+h3{font-size:1.02rem;margin:1.5rem 0 .3rem}
+p,ul{margin:.6rem 0}
+ul{padding-left:1.25rem}
+li{margin:.4rem 0}
+a{color:var(--link);text-underline-offset:2px}
+a:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:2px}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 1.5rem}
+.summary{background:var(--note-bg);border-left:4px solid var(--note-bar);padding:.9rem 1.1rem;border-radius:0 6px 6px 0;margin:1.5rem 0}
+.summary p{margin:.3rem 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem;min-width:30rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-bottom:1px solid var(--rule)}
+th{font-weight:700}
+footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
+@media print{body{background:#fff;color:#000}a{color:#000}}
 </style>
 </head>
 <body>
 <main>
-  <h1>Fevro Browser Privacy Policy</h1>
+<h1>Privacy Policy for Fevro Browser</h1>
+<p class="meta">Effective date: December 7, 2026. Contact: <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a></p>
 
-  <div class="meta">
-    <div><strong>Effective date:</strong> November 25, 2026</div>
-    <div><strong>Developer:</strong> Ash</div>
-    <div><strong>Contact:</strong> <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a></div>
-    <div><strong>App:</strong> Fevro Browser (Android package: com.aistudio.swiftweb.k7m9px)</div>
-  </div>
+<p>Fevro Browser (“the App”) is an Android web browser. This policy explains what stays on your device, what is sent off it and to whom, how it is protected, and how you can control or delete it.</p>
 
-  <nav aria-label="Contents">
-    <strong>Contents</strong>
-    <ol>
-      <li><a href="#intro">Introduction</a></li>
-      <li><a href="#device">Information stored on your device</a></li>
-      <li><a href="#analytics">Analytics</a></li>
-      <li><a href="#third-parties">Information sent to third parties</a></li>
-      <li><a href="#permissions">Permissions</a></li>
-      <li><a href="#use">How we use information</a></li>
-      <li><a href="#retention">Retention and security</a></li>
-      <li><a href="#rights">Your choices and rights</a></li>
-      <li><a href="#children">Children's privacy</a></li>
-      <li><a href="#transfers">International transfers</a></li>
-      <li><a href="#changes">Changes to this policy</a></li>
-      <li><a href="#contact">Contact us</a></li>
-    </ol>
-  </nav>
+<div class="summary">
+<p><strong>In short:</strong></p>
+<p>Your history, bookmarks, passwords and downloads stay on your device. We collect only Firebase Analytics data and feedback you choose to send. We don’t sell your data, show ads, or use advertising IDs. Websites, search engines, DNS providers and other services you use through the App receive normal network requests, as described in section 3.</p>
+</div>
 
-  <h2 id="intro">1. Introduction</h2>
-  <p>This Privacy Policy explains what information Fevro Browser ("the App", "we", "us") collects, how it is used, and the choices you have. We designed the App to keep your browsing data on your device. We do not run our own servers for your browsing data, and we do not sell your personal information.</p>
-  <p>By using the App, you agree to this Privacy Policy. If you do not agree, please do not use the App.</p>
+<h2 id="local">1. Data stored on your device (not collected by us)</h2>
+<p>The following is stored locally and is not uploaded to our servers:</p>
+<ul>
+<li><strong>Browsing and search data:</strong> history, bookmarks, tabs, custom search engines, site permissions, allowlists, custom filter rules and app settings.</li>
+<li><strong>Saved passwords:</strong> credentials you choose to save are stored in encrypted storage backed by the Android Keystore. Opening saved passwords may require your device’s biometric or screen-lock authentication.</li>
+<li><strong>Downloads:</strong> downloaded files stay in the App’s storage on your device.</li>
+<li><strong>Incognito tabs:</strong> use a separate private browsing profile, do not save form entries, and pause live search suggestions. Downloads started in Incognito are tracked separately from normal downloads.</li>
+<li><strong>No automatic cloud backup:</strong> Android Auto Backup is turned off (<code>allowBackup="false"</code>), so the App does not back up its data to cloud storage. Saved-password files are also excluded from device-transfer.</li>
+</ul>
+<p>Other than saved passwords, local browsing data is stored using standard Android app storage and is protected by your device’s own lock screen and encryption.</p>
 
-  <h2 id="device">2. Information stored on your device</h2>
-  <p>The following information is stored locally on your device and is not sent to us:</p>
-  <ul>
-    <li><strong>Browsing history:</strong> page titles, addresses (URLs) and visit times.</li>
-    <li><strong>Bookmarks and Speed Dial:</strong> titles, URLs and folders you create.</li>
-    <li><strong>Downloads:</strong> file names, source URLs, file types, progress and the location of files you download.</li>
-    <li><strong>Settings and preferences:</strong> theme, search engine choice (including custom search engines you add), HTTPS-Only Mode, clear-on-exit options and similar settings.</li>
-    <li><strong>SwiftShield content-blocking data:</strong> your enabled filter lists, custom blocking rules and the list of sites you have allowed.</li>
-    <li><strong>Cookies, cache and site data</strong> stored by the built-in web engine (WebView) while you browse.</li>
-  </ul>
-  <p>You can delete history, downloads, cookies and cache at any time from the App's settings, or by clearing the App's storage in Android settings. Pages opened in an Incognito tab are not saved to your history.</p>
+<h2 id="collected">2. Data we collect</h2>
 
-  <h2 id="analytics">3. Information collected automatically (analytics)</h2>
-  <p>The App uses <strong>Google Firebase Analytics</strong> to understand how the App is used and to improve it. Firebase may collect:</p>
-  <ul>
-    <li>Basic app usage events, such as app opens, daily activity, screens viewed and download actions.</li>
-    <li>Device and app information, such as device model, operating system version, app version, language and approximate region.</li>
-    <li>An app instance identifier generated by Firebase and, where available on your device, your Android Advertising ID.</li>
-    <li>Your IP address, which Google uses to determine approximate location and does not store as part of event data.</li>
-  </ul>
-  <p>This data is processed by Google under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's privacy information</a>. We use it only for analytics and app improvement. The App does not display third-party advertising.</p>
-  <p>You can limit this collection by resetting or deleting your Advertising ID in Android settings (Settings &gt; Privacy &gt; Ads), or by contacting us to request deletion (see Section 12).</p>
+<h3>Analytics and diagnostics (Google Firebase Analytics)</h3>
+<p>The App uses Firebase Analytics to understand usage, stability and performance. It automatically collects:</p>
+<ul>
+<li><strong>Approximate location</strong> derived from your IP address.</li>
+<li><strong>App activity:</strong> screen views, app opens and session events.</li>
+<li><strong>App and device information:</strong> app version, device model, operating system version, language, and performance diagnostics.</li>
+<li><strong>Identifiers:</strong> a Firebase app-instance / installation ID. This is not your advertising ID.</li>
+</ul>
+<p>Advertising ID collection and ad personalization signals are disabled in the App. We do not use analytics for advertising. You can reset or remove the Firebase app-instance ID by clearing the App’s data or uninstalling it.</p>
 
-  <h2 id="third-parties">4. Information sent to third parties when you use the App</h2>
-  <p>As a web browser, the App connects to the internet on your behalf. This necessarily shares some information with the services you choose to use:</p>
-  <ul>
-    <li><strong>Websites you visit</strong> receive your IP address, device and browser details and any information you submit, just as in any browser. Their own privacy policies apply.</li>
-    <li><strong>Search engines.</strong> When you search, your query is sent to the search engine you select (for example Google, DuckDuckGo, Bing, Brave Search, Kagi, or a custom engine you add).</li>
-    <li><strong>Search suggestions.</strong> If search suggestions are enabled, what you type in the address bar may be sent to the suggestion service of your selected engine (for example Google, DuckDuckGo, Bing or Brave) and to Wikipedia to provide suggestions. You can turn suggestions off in settings.</li>
-    <li><strong>Site icons.</strong> The App may request website icons (favicons) from Google's favicon service, which receives the domain of the site.</li>
-    <li><strong>Start page news.</strong> The start page may load headlines from public news feeds (for example BBC News and Google News).</li>
-    <li><strong>Content-blocking lists.</strong> SwiftShield downloads public blocklists from third-party hosts (for example StevenBlack hosts, Peter Lowe's ad server list and the Firebog AdGuard list). These requests do not include your browsing history.</li>
-    <li><strong>Translation.</strong> If you use page translation, the page address is sent to Google Translate.</li>
-  </ul>
-  <p>We do not control these third parties and are not responsible for their privacy practices.</p>
+<h3>Feedback you choose to send (Google Cloud Firestore)</h3>
+<p>If you submit feedback in the App, we receive your rating (1–5), category, message and app version, plus a submission timestamp. Please don’t include passwords, government IDs, financial details or other sensitive information in feedback. Feedback is not tied to an account, because the App has no accounts.</p>
 
-  <h2 id="permissions">5. Permissions</h2>
-  <p>The App requests only the following Android permissions:</p>
-  <ul>
-    <li><strong>Internet and network state:</strong> to load web pages and check connectivity.</li>
-    <li><strong>Wake lock:</strong> to keep downloads running while your screen is off.</li>
-    <li><strong>Advertising ID and ad services access:</strong> used by Firebase Analytics as described in Section 3.</li>
-  </ul>
-  <p>The App does not request access to your contacts, SMS, call logs, microphone, camera, precise location or device storage permissions.</p>
+<h2 id="sharing">3. Sharing and third-party services</h2>
+<p>We do not sell your personal data and do not share it with advertisers. Firebase Analytics and Firestore data is processed by Google as our service provider.</p>
+<p>Separately, when you use certain features, your device contacts the following services directly. Their handling of that data is governed by their own privacy policies.</p>
+<div class="scroll">
+<table>
+<thead><tr><th scope="col">Feature</th><th scope="col">Services contacted</th><th scope="col">What they receive</th></tr></thead>
+<tbody>
+<tr><td>Browsing</td><td>The websites you visit</td><td>Standard web requests, including your IP address.</td></tr>
+<tr><td>Search</td><td>The search engine you select: Google, DuckDuckGo, Bing, Brave Search, Kagi, Wikipedia or one you add</td><td>Your search terms.</td></tr>
+<tr><td>Live search suggestions</td><td>Your selected engine’s suggestion service (for example Google, DuckDuckGo, Bing, Brave or Wikipedia)</td><td>Text as you type in the address bar. Paused in Incognito and can be turned off in settings.</td></tr>
+<tr><td>Encrypted DNS (DNS-over-HTTPS)</td><td>The provider you choose, such as Cloudflare, Google, Quad9, AdGuard, NextDNS, or a custom server. Otherwise, your system DNS.</td><td>The domain names of sites you visit and your IP address.</td></tr>
+<tr><td>Translate page</td><td>Google Translate</td><td>The address of the page you translate.</td></tr>
+<tr><td>News feed (optional)</td><td>BBC News and Google News RSS feeds</td><td>A standard request including your IP address.</td></tr>
+<tr><td>Ad and tracker filter lists</td><td>Public list hosts such as GitHub (StevenBlack hosts), Peter Lowe’s list (pgl.yoyo.org), Firebog, or custom list URLs you add</td><td>A standard request to download the list, including your IP address.</td></tr>
+<tr><td>Safe Browsing</td><td>Android WebView Safe Browsing (Google), where available</td><td>Handled by Android and Google under their policies.</td></tr>
+</tbody>
+</table>
+</div>
+<p>The App can send the Global Privacy Control (Sec-GPC) and Do Not Track signals to websites if you enable those settings. Websites may or may not honor them.</p>
 
-  <h2 id="use">6. How we use information</h2>
-  <p>We use information to operate and improve the App, fix bugs, understand which features are used, and keep the App secure. We do not sell your personal information, and we do not use your browsing history for advertising or profiling.</p>
+<h2 id="permissions">4. Device permissions</h2>
+<ul>
+<li><strong>Internet and network state:</strong> load pages, check connectivity and download files.</li>
+<li><strong>Camera and microphone:</strong> used only when a website asks and you approve. Media goes to that website, not to our servers.</li>
+<li><strong>Location (approximate and precise):</strong> used only if geolocation is enabled and you grant a specific site access. Our servers do not collect your precise location.</li>
+<li><strong>Notifications and foreground services:</strong> show download progress and media playback controls.</li>
+<li><strong>Biometric authentication:</strong> used on your device to confirm it is you before showing saved passwords. Biometric data is handled by Android and never reaches the App or our servers.</li>
+<li><strong>Wake lock:</strong> keeps the device awake briefly so downloads and media playback can continue.</li>
+</ul>
+<p>You can change any permission in Android settings or in the App’s site permissions settings.</p>
 
-  <h2 id="retention">7. Data retention and security</h2>
-  <p>Local data stays on your device until you delete it. Analytics data held by Google Firebase is retained according to the retention settings configured for the App and Google's policies. We use industry-standard protections and offer an HTTPS-Only Mode that upgrades insecure connections where possible. Some websites may still use unencrypted connections, and no method of transmission or storage is completely secure.</p>
+<h2 id="security">5. Where data is stored and how it is protected</h2>
+<ul>
+<li><strong>Server location:</strong> Firebase Analytics and Firestore data is processed on Google Cloud infrastructure, including servers in the United States.</li>
+<li><strong>In transit:</strong> traffic between the App and Firebase, and the App’s own requests to the services in section 3, use HTTPS/TLS. The App includes an HTTPS-first option and shows warnings for certificate errors and for pages flagged as unsafe. Some websites you visit may still use unencrypted HTTP, which the App can load.</li>
+<li><strong>On device:</strong> saved passwords use Android Keystore–backed encryption.</li>
+</ul>
+<p>No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
 
-  <h2 id="rights">8. Your choices and rights</h2>
-  <p>Depending on where you live (for example the European Economic Area, United Kingdom, or California), you may have the right to access, correct, delete or restrict the use of your personal data, to object to processing, and to withdraw consent. Because browsing data is stored only on your device, you can exercise most of these rights directly in the App. For analytics data, contact us at the address below and we will respond within a reasonable time.</p>
+<h2 id="retention">6. Retention, your choices and deletion</h2>
+<ul>
+<li><strong>Local data:</strong> clear history, cookies, cache, saved passwords and site data in the App at any time, or remove everything by uninstalling it.</li>
+<li><strong>Analytics:</strong> Firebase retains analytics data under Google’s standard retention settings. Clearing the App’s data or uninstalling resets the app-instance ID on your device.</li>
+<li><strong>Feedback:</strong> kept only as long as needed to review and improve the App. Because feedback is not linked to an account, to ask for deletion email <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a> with the approximate date and the wording of your message so we can find it.</li>
+</ul>
+<p>Depending on where you live (for example the EEA, UK or California), you may have rights to access, correct or delete personal data, or to object to its processing. Email us to make a request. We can only locate data we are able to link to you, and we may need details to identify your feedback entry.</p>
 
-  <h2 id="children">9. Children's privacy</h2>
-  <p>The App is not directed to children under 13 (or under 16 where required by local law). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+<h2 id="children">7. Children’s privacy</h2>
+<p>Fevro Browser is not directed to children under 13 (or the applicable age of digital consent where you live), and we do not knowingly collect their personal information. If you believe a child has sent personal information through the feedback form, email <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a> and we will delete it.</p>
 
-  <h2 id="transfers">10. International data transfers</h2>
-  <p>Google may process analytics data in countries other than your own, including the United States. Where required, such transfers rely on appropriate safeguards.</p>
+<h2 id="changes">8. Changes to this policy</h2>
+<p>We may update this policy from time to time. Changes will be posted on this page with a new effective date. If a change is material, we will also tell you in the App or in the release notes.</p>
 
-  <h2 id="changes">11. Changes to this policy</h2>
-  <p>We may update this Privacy Policy from time to time. We will post the updated version with a new effective date. Continued use of the App after changes means you accept the updated policy.</p>
+<h2 id="contact">9. Contact us</h2>
+<p>Questions or requests about this policy or your data: <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a>.</p>
 
-  <h2 id="contact">12. Contact us</h2>
-  <p>If you have questions or requests about this Privacy Policy, contact:</p>
-  <p><strong>Ash</strong><br>Email: <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a></p>
-
-  <footer>&copy; 2026 Ash. Fevro Browser Privacy Policy, effective November 25, 2026.</footer>
+<footer>© 2026 Fevro Browser. All rights reserved.</footer>
 </main>
 </body>
 </html>
