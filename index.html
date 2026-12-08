@@ -55,7 +55,7 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 <li><strong>Browsing and search data:</strong> history, bookmarks, tabs, custom search engines, site permissions, allowlists, custom filter rules and app settings.</li>
 <li><strong>Saved passwords:</strong> credentials you choose to save are stored in encrypted storage backed by the Android Keystore. Opening saved passwords may require your device’s biometric or screen-lock authentication.</li>
 <li><strong>Downloads:</strong> downloaded files stay in the App’s storage on your device.</li>
-<li><strong>Incognito tabs:</strong> use a separate private browsing profile, do not save form entries, and pause live search suggestions. Downloads started in Incognito are tracked separately from normal downloads.</li>
+<li><strong>Incognito tabs:</strong> use a separate private browsing profile, do not save form entries, pause live search suggestions, and are excluded from analytics. Downloads started in Incognito are tracked separately from normal downloads.</li>
 <li><strong>No automatic cloud backup:</strong> Android Auto Backup is turned off (<code>allowBackup="false"</code>), so the App does not back up its data to cloud storage. Saved-password files are also excluded from device-transfer.</li>
 </ul>
 <p>Other than saved passwords, local browsing data is stored using standard Android app storage and is protected by your device’s own lock screen and encryption.</p>
@@ -66,11 +66,11 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 <p>The App uses Firebase Analytics to understand usage, stability and performance. It automatically collects:</p>
 <ul>
 <li><strong>Approximate location</strong> derived from your IP address.</li>
-<li><strong>App activity:</strong> screen views, app opens and session events.</li>
+<li><strong>App activity:</strong> screen views, app opens and session events, plus simple feature-usage counts, such as the selected search engine, tab actions, ad-blocking milestones, download counts (with a flag for APK files), and password save and autofill counts. We never log the pages you visit, your search terms, downloaded file names or credentials.</li>
 <li><strong>App and device information:</strong> app version, device model, operating system version, language, and performance diagnostics.</li>
 <li><strong>Identifiers:</strong> a Firebase app-instance / installation ID. This is not your advertising ID.</li>
 </ul>
-<p>Advertising ID collection and ad personalization signals are disabled in the App. We do not use analytics for advertising. You can reset or remove the Firebase app-instance ID by clearing the App’s data or uninstalling it.</p>
+<p>Advertising ID collection and ad personalization signals are disabled in the App. We do not use analytics for advertising. Incognito activity is excluded from usage counts. You can turn off feature-count sharing in the App’s settings; it is also switched off automatically in Paranoid mode. You can reset or remove the Firebase app-instance ID by clearing the App’s data or uninstalling it.</p>
 
 <h3>Feedback you choose to send (Google Cloud Firestore)</h3>
 <p>If you submit feedback in the App, we receive your rating (1–5), category, message and app version, plus a submission timestamp. Please don’t include passwords, government IDs, financial details or other sensitive information in feedback. Feedback is not tied to an account, because the App has no accounts.</p>
@@ -88,7 +88,7 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 <tr><td>Encrypted DNS (DNS-over-HTTPS)</td><td>The provider you choose, such as Cloudflare, Google, Quad9, AdGuard, NextDNS, or a custom server. Otherwise, your system DNS.</td><td>The domain names of sites you visit and your IP address.</td></tr>
 <tr><td>Translate page</td><td>Google Translate</td><td>The address of the page you translate.</td></tr>
 <tr><td>News feed (optional)</td><td>BBC News and Google News RSS feeds</td><td>A standard request including your IP address.</td></tr>
-<tr><td>Ad and tracker filter lists</td><td>Public list hosts such as GitHub (StevenBlack hosts), Peter Lowe’s list (pgl.yoyo.org), Firebog, or custom list URLs you add</td><td>A standard request to download the list, including your IP address.</td></tr>
+<tr><td>Ad and tracker filter lists (optional updates)</td><td>Built-in lists run on your device. If remote updates are enabled, public list hosts such as GitHub (StevenBlack hosts), Peter Lowe’s list (pgl.yoyo.org), Firebog, or custom list URLs you add</td><td>A standard request to download the list, including your IP address.</td></tr>
 <tr><td>Safe Browsing</td><td>Android WebView Safe Browsing (Google), where available</td><td>Handled by Android and Google under their policies.</td></tr>
 </tbody>
 </table>
@@ -109,21 +109,21 @@ footer{margin-top:3rem;color:var(--muted);font-size:.9rem}
 <h2 id="security">5. Where data is stored and how it is protected</h2>
 <ul>
 <li><strong>Server location:</strong> Firebase Analytics and Firestore data is processed on Google Cloud infrastructure, including servers in the United States.</li>
-<li><strong>In transit:</strong> traffic between the App and Firebase, and the App’s own requests to the services in section 3, use HTTPS/TLS. The App includes an HTTPS-first option and shows warnings for certificate errors and for pages flagged as unsafe. Some websites you visit may still use unencrypted HTTP, which the App can load.</li>
+<li><strong>In transit:</strong> traffic between the App and Firebase, and the App’s own requests to the services in section 3, use HTTPS/TLS. The App includes an HTTPS-first option that upgrades insecure links, and it blocks pages with SSL/TLS certificate errors rather than letting you continue. Some websites you visit may still use unencrypted HTTP, which the App can load.</li>
 <li><strong>On device:</strong> saved passwords use Android Keystore–backed encryption.</li>
 </ul>
 <p>No method of storage or transmission is completely secure, so we cannot guarantee absolute security.</p>
 
 <h2 id="retention">6. Retention, your choices and deletion</h2>
 <ul>
-<li><strong>Local data:</strong> clear history, cookies, cache, saved passwords and site data in the App at any time, or remove everything by uninstalling it.</li>
-<li><strong>Analytics:</strong> Firebase retains analytics data under Google’s standard retention settings. Clearing the App’s data or uninstalling resets the app-instance ID on your device.</li>
-<li><strong>Feedback:</strong> kept only as long as needed to review and improve the App. Because feedback is not linked to an account, to ask for deletion email <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a> with the approximate date and the wording of your message so we can find it.</li>
+<li><strong>Local data (you control this):</strong> clear history, cookies, cache, saved passwords and site data in the App at any time, or remove everything by uninstalling it.</li>
+<li><strong>Analytics:</strong> we do not offer a way to delete analytics data already collected. It is retained under Google’s standard Firebase retention settings. Clearing the App’s data or uninstalling resets the app-instance ID on your device, so later activity is not linked to earlier activity.</li>
+<li><strong>Feedback:</strong> we do not currently offer a way to delete feedback after you send it. It is kept only as long as needed to review and improve the App. It is not linked to an account, so please don’t include personal information in it.</li>
 </ul>
-<p>Depending on where you live (for example the EEA, UK or California), you may have rights to access, correct or delete personal data, or to object to its processing. Email us to make a request. We can only locate data we are able to link to you, and we may need details to identify your feedback entry.</p>
+<p>The App has no accounts, and we do not collect your name, email address or other details that directly identify you, so we cannot look up or delete data held off your device on your behalf. You can still stop future collection by uninstalling the App. You may contact us with questions at any time.</p>
 
 <h2 id="children">7. Children’s privacy</h2>
-<p>Fevro Browser is not directed to children under 13 (or the applicable age of digital consent where you live), and we do not knowingly collect their personal information. If you believe a child has sent personal information through the feedback form, email <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a> and we will delete it.</p>
+<p>Fevro Browser is not directed to children under 13 (or the applicable age of digital consent where you live), and we do not knowingly collect their personal information. If you believe a child has sent personal information through the feedback form, email <a href="mailto:ashgang10@proton.me">ashgang10@proton.me</a> so we can review it.</p>
 
 <h2 id="changes">8. Changes to this policy</h2>
 <p>We may update this policy from time to time. Changes will be posted on this page with a new effective date. If a change is material, we will also tell you in the App or in the release notes.</p>
